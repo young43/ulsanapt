@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07 13:05",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08 04:39",
+  "as_of": "2026-12-08",
   "history_days": 90,
-  "count": 45,
+  "count": 44,
   "filters": {
     "included_districts": [
       "중구",
@@ -64,36 +64,36 @@
     "https://www.onbid.co.kr/op/cltrpbancinf/clbtcltrclg/cltrclbtcltrclg/CltrClbtCltrClgController/inqCltrClbtRlstClg.do"
   ],
   "errors": [
-    "예정 검색목록: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/search_list.php?acourt=411&acharge=10&usage_codes=101&rows=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee600>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-07: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-07 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee840>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-06: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-06 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaed730>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-05: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-05 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaeed50>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-04: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-04 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef0e0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-03: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef650>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-02: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-02 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef950>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-12-01: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaeef00>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-30: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaeed50>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-29: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-29 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaedb20>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-28: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-28 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee990>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-27: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaefc20>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-26: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee180>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-25: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee090>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-24: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-24 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaece90>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-23: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-23 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcab24080>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-22: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-22 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcab274d0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-21: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-21 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaeccb0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-20: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaee240>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-19: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-19 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaefd40>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-18: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaefc50>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-17: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-17 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaed6a0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-16: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-16 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaeeb40>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-15: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef050>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-14: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-14 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef650>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-13: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcab24710>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-12: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcab242f0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-11: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcab247a0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-10: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaefaa0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
-    "2026-11-09: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-09 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x765dcaaef050>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))"
+    "예정 검색목록: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/search_list.php?acourt=411&acharge=10&usage_codes=101&rows=20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6210>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-08: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-08 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6480>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-07: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-07 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f5310>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-06: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-06 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6990>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-05: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-05 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6d20>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-04: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-04 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7290>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-03: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-03 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7380>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-02: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-02 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f71d0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-12-01: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-12-01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f69f0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-30: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f5310>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-29: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-29 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6720>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-28: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-28 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f77a0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-27: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7d70>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-26: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f5d30>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-25: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-25 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f5220>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-24: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-24 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f5130>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-23: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-23 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e832f080>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-22: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-22 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f51c0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-21: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-21 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7c50>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-20: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7d70>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-19: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-19 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6330>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-18: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f67e0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-17: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-17 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f68a0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-16: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-16 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6ae0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-15: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f6930>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-14: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-14 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f74a0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-13: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e832c290>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-12: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-12 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e832d1c0>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-11: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7560>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))",
+    "2026-11-10: HTTPSConnectionPool(host='www.winnerauction.co.kr', port=443): Max retries exceeded with url: /search/calendar_list.php?acharge=10&acourt=411&aorder=b.event_year%2Cb.event_no%2Ca.no&ipdate1=2026-11-10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.winnerauction.co.kr', port=443) at 0x70c4e82f7140>, 'Connection to www.winnerauction.co.kr timed out. (connect timeout=30)'))"
   ],
   "auctions": [
     {
@@ -5748,242 +5748,6 @@
       ]
     },
     {
-      "id": "court:2025-12491:울산광역시중구학성동20312강변경남팰리스15층1501호",
-      "tracking_key": "court:2025-12491:울산광역시중구학성동20312강변경남팰리스15층1501호",
-      "source_origin": "official_detail",
-      "source_type": "court",
-      "auction_kind": "법원경매",
-      "case_no": "2025-12491",
-      "case_display": "2025타경12491",
-      "court": "울산지방법원",
-      "category": "아파트",
-      "district": "중구",
-      "complex": "강변경남팰리스",
-      "address": "울산광역시 중구 학성동 203-12 강변경남팰리스 15층1501호",
-      "bid_date": "2026-12-15",
-      "next_bid_date": "2026-12-15",
-      "last_bid_date": "2026-09-02",
-      "status": "입찰 예정",
-      "status_raw": "유찰 1회 후 다음 매각",
-      "auction_round": 2,
-      "failed_count": 1,
-      "is_failed": true,
-      "is_reauction": true,
-      "previous_status": "유찰",
-      "appraisal": 325000000,
-      "minimum_price": 227500000,
-      "final_price": null,
-      "minimum_ratio": 70,
-      "final_ratio": null,
-      "discount_vs_appraisal": 30.0,
-      "market_price": null,
-      "market_discount": null,
-      "market_note": "국토교통부 실거래가 자동 매칭 전 — 단지명·면적 확인 후 별도 연동",
-      "land_pyeong": null,
-      "building_pyeong": 25.61,
-      "building_m2": 84.648,
-      "supply_pyeong": null,
-      "is_interest": true,
-      "is_upcoming": true,
-      "risk_tags": [
-        "유찰 1회",
-        "2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 "
-      ],
-      "school_access": "미확인 — 현장·지도 확인 필요",
-      "rights_note": "법원 공식목록 비고: 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨. 공식 사건 상세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요. 공식 상세 비고: 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)(별지 첨부 참조)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨 / 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨",
-      "area_note": "법원 공식목록 건물면적 기준 — 전용면적·공급면적은 원문에서 최종 확인",
-      "source_name": "대한민국 법원경매정보 공식 상세조회",
-      "source_kind": "공식 사건 상세 응답",
-      "source_url": "https://www.courtauction.go.kr/",
-      "official_url": "https://www.courtauction.go.kr/",
-      "court_docid": "B0004112025013001249111",
-      "court_object_no": "1",
-      "court_object_seq": "1",
-      "auction_history": [
-        {
-          "bid_date": "2026-09-02",
-          "status": "매각기일 경과",
-          "minimum_price": 325000000,
-          "minimum_ratio": 100,
-          "auction_round": 1
-        },
-        {
-          "bid_date": "2026-12-15",
-          "status": "입찰 예정",
-          "minimum_price": 227500000,
-          "minimum_ratio": 70,
-          "auction_round": 1
-        },
-        {
-          "bid_date": "2026-12-22",
-          "status": "입찰 예정",
-          "minimum_price": null,
-          "minimum_ratio": null,
-          "auction_round": 2
-        }
-      ],
-      "case_type": "부동산임의경매",
-      "claim_amount": 243035120,
-      "case_received_date": "2025-09-04",
-      "case_command_date": "2025-09-05",
-      "rights_reference": "2022.03.02.근저당권",
-      "special_notes": "2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)(별지 첨부 참조)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨 / 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨",
-      "official_detail_url": "https://www.courtauction.go.kr/pgj/pgj15B/selectAuctnCsSrchRslt.on",
-      "map_query": "울산광역시 중구 학성동 203-12 강변경남팰리스 15층1501호",
-      "map_url": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%ED%95%99%EC%84%B1%EB%8F%99%20203-12%20%EA%B0%95%EB%B3%80%EA%B2%BD%EB%82%A8%ED%8C%B0%EB%A6%AC%EC%8A%A4%2015%EC%B8%B51501%ED%98%B8",
-      "tenant_evidence": [],
-      "tenant_status": "공개자료에서 임차인 정보 미확인",
-      "tenant_note": "임차인이 없다는 뜻이 아닙니다. 매각물건명세서·현황조사서에서 반드시 확인하세요.",
-      "occupancy_status": "실제 점유·공실 여부 확인 필요",
-      "risk_flags": [
-        "유찰·재매각 이력",
-        "권리 관련 문구",
-        "특수권리 문구 — 순위·소멸 확인 필요"
-      ],
-      "risk_level": "주의 필요",
-      "beginner_warnings": [
-        "임차인 없음으로 단정하지 말고, 매각물건명세서·현황조사서에서 임차인·보증금·전입일·확정일자·배당요구를 확인하세요.",
-        "낙찰가 외에 취득세·법무사비·명도비·수리비·체납관리비 등 추가 비용을 예산에 넣으세요.",
-        "등기사항증명서에서 말소기준권리와 매각으로 소멸하지 않을 수 있는 권리를 확인하세요.",
-        "유찰·재매각 사유와 매수신청보증금 비율을 이번 회차 공식 공고에서 다시 확인하세요."
-      ],
-      "bid_checklist": [
-        "매각물건명세서: 임차인, 보증금, 전입일, 확정일자, 배당요구, 인수조건",
-        "현황조사서: 실제 점유자, 공실 여부, 점유 관계와 현장 상태",
-        "등기사항증명서: 말소기준권리, 근저당·압류·가압류·전세권·임차권등기",
-        "현장·관리사무소: 누수·수리비·체납관리비·명도 가능성"
-      ],
-      "market_analysis": {
-        "fields": {
-          "kb_price": null,
-          "recent_same_area": null,
-          "recent_3m_average": null,
-          "recent_1y_average": null,
-          "recent_high": null,
-          "recent_low": null,
-          "current_lowest_listing": null,
-          "current_average_asking": null,
-          "same_building_similar_floor": null
-        },
-        "field_labels": {
-          "kb_price": "KB 시세",
-          "recent_same_area": "최근 동일평형 실거래가",
-          "recent_3m_average": "최근 3개월 평균 실거래가",
-          "recent_1y_average": "최근 1년 평균 실거래가",
-          "recent_high": "최근 최고 실거래가",
-          "recent_low": "최근 최저 실거래가",
-          "current_lowest_listing": "현재 최저 매물가",
-          "current_average_asking": "현재 평균 호가",
-          "same_building_similar_floor": "동일 동·유사 층 실거래가"
-        },
-        "conservative_price": null,
-        "conservative_method": "데이터 부족 — KB·실거래·호가 자료가 연결되지 않았습니다.",
-        "status": "데이터 없음",
-        "source_note": "시세는 자동 확정하지 않으며, 국토교통부·KB·현장 매물 자료를 대조해야 합니다."
-      },
-      "rights_analysis": {
-        "timeline": [
-          {
-            "date": "2022-03-02",
-            "date_display": "2022.03.02",
-            "label": "근저당권",
-            "source": "공식 권리 참고문구",
-            "evidence": "2022.03.02.근저당권",
-            "is_reference_candidate": true,
-            "status": "말소기준권리 후보 — 공식 참고문구 기준"
-          },
-          {
-            "date": "2026-10-06",
-            "date_display": "2026.10.06",
-            "label": "유치권",
-            "source": "공식 상세 비고 / 공개목록·권리 메모",
-            "evidence": "2026.11.19.자)(별지 첨부 참조)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨 / 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.",
-            "is_reference_candidate": false,
-            "status": "후순위 가능성 — 소멸 여부 확인 필요"
-          },
-          {
-            "date": "2026-10-27",
-            "date_display": "2026.10.27",
-            "label": "유치권",
-            "source": "공식 상세 비고 / 공개목록·권리 메모",
-            "evidence": "최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)(별지 첨부 참조)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨 / 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.",
-            "is_reference_candidate": false,
-            "status": "후순위 가능성 — 소멸 여부 확인 필요"
-          },
-          {
-            "date": "2026-11-19",
-            "date_display": "2026.11.19",
-            "label": "유치권",
-            "source": "공식 상세 비고 / 공개목록·권리 메모",
-            "evidence": "세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요. 공식 상세 비고: 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)(별지 첨부 참조)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨 / 2026.10.6.",
-            "is_reference_candidate": false,
-            "status": "후순위 가능성 — 소멸 여부 확인 필요"
-          }
-        ],
-        "special_rights": [
-          {
-            "label": "유치권",
-            "status": "유치권 문구 — 순위·소멸 여부 확인 필요",
-            "source": "공식 상세 비고 / 공개목록·권리 메모",
-            "evidence": "법원 공식목록 비고: 2026.10.6. 최정애로부터 공사비 등 채권 180,000,000원을 위하여 유치권신고서 및 의견서(2026.11.19.자)가 제출되었으나 그 성립여부는 불분명함. 이에 대하여 2026.10.27. 신청채권자로부터 유치권배제의견서(별지 첨부 참조)가 제출됨. 공식 사건 상세·매각물건명세서·현황조사"
-          }
-        ],
-        "reference_candidate_date": "2022-03-02",
-        "summary": "말소기준권리 후보 2022.03.02 — 등기사항증명서로 최종 확인 필요",
-        "acquisition_summary": "선순위 권리 존재 가능성 — 낙찰자 인수 여부 확인 필요",
-        "source_note": "권리 순위·소멸은 자동 확정하지 않습니다. 최신 등기사항증명서와 매각물건명세서를 대조하세요."
-      },
-      "tenant_analysis": {
-        "structured_data_available": false,
-        "records": [],
-        "status": "공개자료에서 임차인별 정보 미확인",
-        "evidence_terms": [],
-        "evidence": [],
-        "move_in_date": null,
-        "fixed_date": null,
-        "occupancy": "확인 필요",
-        "deposit": null,
-        "monthly_rent": null,
-        "distribution_requested": null,
-        "distribution_date": null,
-        "priority_assessment": "선순위·후순위 산정 불가 — 전입일·말소기준권리·점유 자료 필요",
-        "opposability_assessment": "확인 필요 — 공개자료에서 전입·점유·확정일자 미확인",
-        "expected_distribution": null,
-        "estimated_unpaid_deposit": null,
-        "estimated_takeover_amount": null,
-        "takeover_assessment": "산정 불가 — 임차보증금·배당요구·권리순위 원문 확인 필요",
-        "reference_right_date": "2022-03-02"
-      },
-      "occupancy_analysis": {
-        "type": "점유자 불명",
-        "difficulty": "확인 필요",
-        "reason": "소유자·임차인·공실을 특정할 공개문구가 없습니다.",
-        "source_note": "현황조사서·현장·관리사무소 확인 필요"
-      },
-      "management_analysis": {
-        "total": null,
-        "common": null,
-        "exclusive": null,
-        "period": "",
-        "status": "관리사무소 확인 필요 — 공개자료에 체납 내역 없음",
-        "source_note": "관리비 체납은 공용·전용 부분과 승계 여부를 관리사무소에서 확인하세요."
-      },
-      "estimated_takeover_amount": null,
-      "beginner_risk_level": "초보자 주의",
-      "beginner_risk_reasons": [
-        "특수권리 문구가 있어 선순위·소멸 여부 확인이 필요합니다.",
-        "임차인별 공개자료가 부족하여 대항력·배당·인수금액을 산정할 수 없습니다.",
-        "현재 점유자와 명도 난이도를 공개자료만으로 확인할 수 없습니다.",
-        "KB 시세·실거래가·호가 자료가 없어 보수적 시세를 계산할 수 없습니다.",
-        "유찰·재매각 이력이 있어 이번 회차 조건을 다시 확인해야 합니다."
-      ],
-      "analysis_sources": [
-        "법원·온비드 공개목록",
-        "공식 사건 상세 응답(확인된 물건만)",
-        "rights_reference / special_notes / rights_note"
-      ]
-    },
-    {
       "id": "court:2026-10362:울산광역시남구무거동1584무거동롯데캐슬101동6층602호",
       "tracking_key": "court:2026-10362:울산광역시남구무거동1584무거동롯데캐슬101동6층602호",
       "source_origin": "official_court",
@@ -7885,7 +7649,7 @@
     {
       "id": "court:2025-13097:울산광역시남구무거동2751주공아파트107동10층1004호",
       "tracking_key": "court:2025-13097:울산광역시남구무거동2751주공아파트107동10층1004호",
-      "source_origin": "official_court",
+      "source_origin": "official_detail",
       "source_type": "court",
       "auction_kind": "법원경매",
       "case_no": "2025-13097",
@@ -7897,7 +7661,7 @@
       "address": "울산광역시 남구 무거동 275-1 주공아파트 107동 10층1004호",
       "bid_date": "2026-12-17",
       "next_bid_date": "2026-12-17",
-      "last_bid_date": "",
+      "last_bid_date": "2026-11-12",
       "status": "입찰 예정",
       "status_raw": "유찰 3회 후 다음 매각",
       "auction_round": 4,
@@ -7924,10 +7688,10 @@
         "유찰 3회"
       ],
       "school_access": "미확인 — 현장·지도 확인 필요",
-      "rights_note": "공식 사건 상세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요.",
+      "rights_note": "공식 사건 상세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요. 공식 상세 비고: 매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함",
       "area_note": "법원 공식목록 건물면적 기준 — 전용면적·공급면적은 원문에서 최종 확인",
-      "source_name": "대한민국 법원경매정보 공식 검색목록",
-      "source_kind": "공식 검색 응답",
+      "source_name": "대한민국 법원경매정보 공식 상세조회",
+      "source_kind": "공식 사건 상세 응답",
       "source_url": "https://www.courtauction.go.kr/",
       "official_url": "https://www.courtauction.go.kr/",
       "court_docid": "B0004112025013001309711",
@@ -7935,30 +7699,68 @@
       "court_object_seq": "1",
       "auction_history": [
         {
+          "bid_date": "2026-09-09",
+          "status": "매각기일 경과",
+          "minimum_price": 245000000,
+          "minimum_ratio": 100,
+          "auction_round": 1
+        },
+        {
+          "bid_date": "2026-10-07",
+          "status": "매각기일 경과",
+          "minimum_price": 171500000,
+          "minimum_ratio": 70,
+          "auction_round": 1
+        },
+        {
+          "bid_date": "2026-11-12",
+          "status": "매각기일 경과",
+          "minimum_price": 120050000,
+          "minimum_ratio": 49,
+          "auction_round": 1
+        },
+        {
           "bid_date": "2026-12-17",
           "status": "입찰 예정",
           "minimum_price": 84035000,
           "minimum_ratio": 34,
-          "auction_round": 4
+          "auction_round": 1
+        },
+        {
+          "bid_date": "2026-12-24",
+          "status": "입찰 예정",
+          "minimum_price": null,
+          "minimum_ratio": null,
+          "auction_round": 2
         }
       ],
-      "case_type": "",
-      "claim_amount": null,
-      "case_received_date": "",
-      "case_command_date": "",
-      "rights_reference": "",
-      "special_notes": "",
+      "case_type": "부동산강제경매",
+      "claim_amount": 200000000,
+      "case_received_date": "2025-12-19",
+      "case_command_date": "2025-12-19",
+      "rights_reference": "2024. 04. 26. 압류",
+      "special_notes": "매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+      "official_detail_url": "https://www.courtauction.go.kr/pgj/pgj15B/selectAuctnCsSrchRslt.on",
       "map_query": "울산광역시 남구 무거동 275-1 주공아파트 107동 10층1004호",
       "map_url": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC%20%EB%AC%B4%EA%B1%B0%EB%8F%99%20275-1%20%EC%A3%BC%EA%B3%B5%EC%95%84%ED%8C%8C%ED%8A%B8%20107%EB%8F%99%2010%EC%B8%B51004%ED%98%B8",
-      "tenant_evidence": [],
-      "tenant_status": "공개자료에서 임차인 정보 미확인",
-      "tenant_note": "임차인이 없다는 뜻이 아닙니다. 매각물건명세서·현황조사서에서 반드시 확인하세요.",
-      "occupancy_status": "실제 점유·공실 여부 확인 필요",
+      "tenant_evidence": [
+        "임대차",
+        "주택임차권",
+        "임차권등기",
+        "보증금",
+        "확정일자"
+      ],
+      "tenant_status": "임차권 관련 문구 있음",
+      "tenant_note": "임차인 존재·보증금 인수 여부가 확정된다는 뜻은 아니며, 공식 서류 대조가 필요합니다.",
+      "occupancy_status": "점유 관련 문구 있음 — 현황조사서·현장 재확인",
       "risk_flags": [
-        "유찰·재매각 이력"
+        "유찰·재매각 이력",
+        "임차권·보증금 문구",
+        "권리 관련 문구"
       ],
       "risk_level": "주의 필요",
       "beginner_warnings": [
+        "임차권 관련 문구가 있습니다. 보증금 인수 여부·전입일·확정일자·배당요구 여부를 확인하기 전에는 입찰하지 마세요.",
         "임차인 없음으로 단정하지 말고, 매각물건명세서·현황조사서에서 임차인·보증금·전입일·확정일자·배당요구를 확인하세요.",
         "낙찰가 외에 취득세·법무사비·명도비·수리비·체납관리비 등 추가 비용을 예산에 넣으세요.",
         "등기사항증명서에서 말소기준권리와 매각으로 소멸하지 않을 수 있는 권리를 확인하세요.",
@@ -7999,19 +7801,71 @@
         "source_note": "시세는 자동 확정하지 않으며, 국토교통부·KB·현장 매물 자료를 대조해야 합니다."
       },
       "rights_analysis": {
-        "timeline": [],
+        "timeline": [
+          {
+            "date": "2022-04-25",
+            "date_display": "2022.04.25",
+            "label": "주택임차권",
+            "source": "공식 상세 비고 / 공개목록·권리 메모",
+            "evidence": "4번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+            "is_reference_candidate": false,
+            "status": "순위 확인 필요"
+          },
+          {
+            "date": "2022-05-31",
+            "date_display": "2022.05.31",
+            "label": "주택임차권",
+            "source": "공식 상세 비고 / 공개목록·권리 메모",
+            "evidence": "확인하세요. 공식 상세 비고: 매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함",
+            "is_reference_candidate": false,
+            "status": "순위 확인 필요"
+          },
+          {
+            "date": "2024-04-26",
+            "date_display": "2024.04.26",
+            "label": "압류",
+            "source": "공식 권리 참고문구",
+            "evidence": "2024. 04. 26. 압류",
+            "is_reference_candidate": false,
+            "status": "순위 확인 필요"
+          },
+          {
+            "date": "2024-06-05",
+            "date_display": "2024.06.05",
+            "label": "주택임차권",
+            "source": "공식 상세 비고 / 공개목록·권리 메모",
+            "evidence": "공식 사건 상세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요. 공식 상세 비고: 매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증",
+            "is_reference_candidate": false,
+            "status": "순위 확인 필요"
+          }
+        ],
         "special_rights": [],
         "reference_candidate_date": "",
-        "summary": "등기 날짜 자료 없음 — 등기사항증명서 확인 필요",
+        "summary": "등기 관련 날짜는 일부 확인되지만 말소기준권리 후보를 특정할 수 없습니다.",
         "acquisition_summary": "현재 수집 문구만으로 낙찰자 인수권리를 확정할 수 없음 — 최신 서류 확인 필요",
         "source_note": "권리 순위·소멸은 자동 확정하지 않습니다. 최신 등기사항증명서와 매각물건명세서를 대조하세요."
       },
       "tenant_analysis": {
         "structured_data_available": false,
         "records": [],
-        "status": "공개자료에서 임차인별 정보 미확인",
-        "evidence_terms": [],
-        "evidence": [],
+        "status": "구조화된 임차인 정보 없음 — 관련 문구만 확인",
+        "evidence_terms": [
+          "임대차",
+          "주택임차권",
+          "임차권등기",
+          "보증금",
+          "확정일자"
+        ],
+        "evidence": [
+          {
+            "source": "공식 상세 비고",
+            "text": "매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함"
+          },
+          {
+            "source": "권리·임차인 메모",
+            "text": "공식 사건 상세·매각물건명세서·현황조사서·등기사항증명서를 확인하세요. 공식 상세 비고: 매수인에게 대항할 수 있는 을구 14번 주택임차권등기(2024.06.05. 접수 제67662호)있음(임대차보증금 200,000,000원, 전입일자 2022.05.31. 점유개시일자 2022.05.31., 확정일자 2022.04.25.). 배당에서 보증금이 전액 변제되지 아니하면 잔액을 매수인이 인수함"
+          }
+        ],
         "move_in_date": null,
         "fixed_date": null,
         "occupancy": "확인 필요",
@@ -8020,7 +7874,7 @@
         "distribution_requested": null,
         "distribution_date": null,
         "priority_assessment": "선순위·후순위 산정 불가 — 전입일·말소기준권리·점유 자료 필요",
-        "opposability_assessment": "확인 필요 — 공개자료에서 전입·점유·확정일자 미확인",
+        "opposability_assessment": "대항력 가능성 — 점유·전입·확정일자·배당요구 확인 필요",
         "expected_distribution": null,
         "estimated_unpaid_deposit": null,
         "estimated_takeover_amount": null,
@@ -8029,8 +7883,8 @@
       },
       "occupancy_analysis": {
         "type": "점유자 불명",
-        "difficulty": "확인 필요",
-        "reason": "소유자·임차인·공실을 특정할 공개문구가 없습니다.",
+        "difficulty": "높음",
+        "reason": "임차권 관련 문구는 있으나 실제 점유 여부가 확인되지 않았습니다.",
         "source_note": "현황조사서·현장·관리사무소 확인 필요"
       },
       "management_analysis": {
@@ -8042,12 +7896,13 @@
         "source_note": "관리비 체납은 공용·전용 부분과 승계 여부를 관리사무소에서 확인하세요."
       },
       "estimated_takeover_amount": null,
-      "beginner_risk_level": "추가 확인 필요",
+      "beginner_risk_level": "초보자 주의",
       "beginner_risk_reasons": [
+        "임차권·대항력 관련 문구가 있어 보증금 인수 가능성을 확인해야 합니다.",
+        "임차권 관련 문구는 있으나 전입일·확정일자·배당요구 자료가 구조화되어 있지 않습니다.",
         "임차인별 공개자료가 부족하여 대항력·배당·인수금액을 산정할 수 없습니다.",
         "현재 점유자와 명도 난이도를 공개자료만으로 확인할 수 없습니다.",
         "KB 시세·실거래가·호가 자료가 없어 보수적 시세를 계산할 수 없습니다.",
-        "등기 날짜 자료가 없어 권리 순위 판단은 등기사항증명서 확인이 필요합니다.",
         "유찰·재매각 이력이 있어 이번 회차 조건을 다시 확인해야 합니다."
       ],
       "analysis_sources": [
